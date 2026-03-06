@@ -1,0 +1,114 @@
+.news {
+  background: var(--color-offwhite);
+}
+
+.news-header {
+  text-align: center;
+  margin-bottom: var(--spacing-2xl);
+}
+
+.news-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--spacing-lg);
+}
+
+.news-card {
+  background: var(--color-white);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.news-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-xl);
+}
+
+.news-card-image {
+  position: relative;
+  height: 200px;
+  overflow: hidden;
+}
+
+.news-card:nth-child(1) .news-card-image {
+  background: linear-gradient(135deg, #c8102e 0%, #53354a 100%);
+}
+
+.news-card:nth-child(2) .news-card-image {
+  background: linear-gradient(135deg, #0f3460 0%, #16213e 100%);
+}
+
+.news-card:nth-child(3) .news-card-image {
+  background: linear-gradient(135deg, #1a1a2e 0%, #c8102e 100%);
+}
+
+.news-card-bg-icon {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 56px;
+  height: 56px;
+  color: rgba(255, 255, 255, 0.2);
+}
+
+.news-card-date {
+  position: absolute;
+  bottom: var(--spacing-sm);
+  left: var(--spacing-sm);
+  background: var(--color-primary);
+  color: var(--color-white);
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  padding: 0.4rem 0.85rem;
+  border-radius: var(--radius-sm);
+  letter-spacing: 0.5px;
+}
+
+.news-card-body {
+  padding: var(--spacing-md) var(--spacing-md) var(--spacing-lg);
+}
+
+.news-card-title {
+  font-family: var(--font-body);
+  font-size: var(--fs-base);
+  font-weight: 700;
+  color: var(--color-secondary);
+  margin-bottom: 0.5rem;
+  line-height: 1.4;
+}
+
+.news-card-excerpt {
+  font-size: var(--fs-sm);
+  color: var(--color-text-light);
+  line-height: 1.6;
+  margin-bottom: var(--spacing-sm);
+}
+
+.news-card-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  color: var(--color-primary);
+  transition: gap var(--transition);
+}
+
+.news-card-link:hover {
+  gap: 0.6rem;
+}
+
+@media (max-width: 1024px) {
+  .news-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .news-grid {
+    grid-template-columns: 1fr;
+  }
+}

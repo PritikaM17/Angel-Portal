@@ -1,0 +1,70 @@
+.tutors {
+  background-color: var(--color-offwhite);
+}
+
+.tutors-desc {
+  font-size: var(--fs-md);
+  color: var(--color-text-light);
+  line-height: 1.8;
+  max-width: 800px;
+  margin-bottom: var(--spacing-2xl);
+}
+
+.tutors-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--spacing-lg);
+}
+
+.tutor-card {
+  background: var(--color-white);
+  border-radius: var(--radius-lg);
+  padding: var(--spacing-xl);
+  text-align: center;
+  box-shadow: var(--shadow-sm);
+  transition: box-shadow var(--transition);
+}
+
+.tutor-card:hover {
+  box-shadow: var(--shadow-md);
+}
+
+.tutor-avatar {
+  width: 100px;
+  height: 100px;
+  margin: 0 auto var(--spacing-md);
+  border-radius: 50%;
+  overflow: hidden;
+  background: var(--color-light-gray);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.tutor-avatar-icon {
+  width: 44px;
+  height: 44px;
+  color: var(--color-text-muted);
+}
+
+.tutor-name {
+  font-family: var(--font-heading);
+  font-size: var(--fs-lg);
+  color: var(--color-secondary);
+  margin-bottom: var(--spacing-xs);
+}
+
+.tutor-role {
+  font-size: var(--fs-sm);
+  color: var(--color-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+@media (max-width: 768px) {
+  .tutors-grid {
+    grid-template-columns: 1fr;
+    max-width: 320px;
+    margin: 0 auto;
+  }
+}

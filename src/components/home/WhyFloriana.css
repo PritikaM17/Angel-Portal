@@ -1,0 +1,77 @@
+.why-floriana {
+  background: linear-gradient(180deg, var(--color-white) 0%, var(--color-offwhite) 100%);
+}
+
+.why-floriana-header {
+  text-align: center;
+  margin-bottom: var(--spacing-2xl);
+}
+
+.why-floriana-cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--spacing-lg);
+}
+
+.floriana-card {
+  flex: 0 1 200px;
+  text-align: center;
+  padding: var(--spacing-xl) var(--spacing-md) var(--spacing-lg);
+  border-radius: var(--radius-xl);
+  background: var(--color-white);
+  box-shadow: var(--shadow-sm);
+  transition: transform var(--transition), box-shadow var(--transition);
+  cursor: default;
+}
+
+.floriana-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-lg);
+}
+
+.floriana-card-icon-ring {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  margin: 0 auto var(--spacing-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(
+    135deg,
+    color-mix(in srgb, var(--card-color) 8%, white),
+    color-mix(in srgb, var(--card-color) 18%, white)
+  );
+  border: 2px solid color-mix(in srgb, var(--card-color) 25%, white);
+  transition: transform var(--transition);
+}
+
+.floriana-card:hover .floriana-card-icon-ring {
+  transform: scale(1.08);
+}
+
+.floriana-card-icon {
+  width: 30px;
+  height: 30px;
+  color: var(--card-color);
+}
+
+.floriana-card-title {
+  font-family: var(--font-body);
+  font-size: var(--fs-base);
+  font-weight: 600;
+  color: var(--color-secondary);
+}
+
+@media (max-width: 768px) {
+  .floriana-card {
+    flex: 0 1 calc(50% - var(--spacing-lg));
+  }
+}
+
+@media (max-width: 480px) {
+  .floriana-card {
+    flex: 0 1 100%;
+  }
+}

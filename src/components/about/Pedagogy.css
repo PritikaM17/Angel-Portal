@@ -1,0 +1,31 @@
+.pedagogy-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--spacing-2xl);
+  align-items: center;
+}
+
+.pedagogy-body {
+  font-size: var(--fs-md);
+  color: var(--color-text-light);
+  line-height: 1.8;
+  margin-top: var(--spacing-md);
+}
+
+.pedagogy-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+}
+
+@media (max-width: 768px) {
+  .pedagogy-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .pedagogy-image {
+    order: -1;
+  }
+}

@@ -1,0 +1,56 @@
+.mission {
+  background-color: var(--color-offwhite);
+}
+
+.mission-inner {
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.mission-inner .section-label {
+  margin-bottom: var(--spacing-lg);
+}
+
+.mission-quote {
+  font-family: var(--font-heading);
+  font-size: var(--fs-xl);
+  font-style: italic;
+  line-height: 1.8;
+  color: var(--color-text);
+  position: relative;
+  padding-top: var(--spacing-lg);
+}
+
+.mission-quote::before {
+  content: '\201C';
+  font-family: var(--font-heading);
+  font-size: 6rem;
+  color: var(--color-primary);
+  position: absolute;
+  top: -1rem;
+  left: 50%;
+  transform: translateX(-50%);
+  line-height: 1;
+  opacity: 0.3;
+}
+
+.mission-accent {
+  width: 60px;
+  height: 4px;
+  background: var(--color-primary);
+  margin: var(--spacing-lg) auto 0;
+  border-radius: 2px;
+}
+
+@media (max-width: 768px) {
+  .mission-quote {
+    font-size: var(--fs-lg);
+  }
+
+  .mission-quote::before {
+    font-size: 4rem;
+    top: -0.5rem;
+  }
+}
