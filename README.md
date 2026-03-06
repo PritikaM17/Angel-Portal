@@ -2,6 +2,9 @@
 
 A static 3-page frontend website built with **React**, recreating the [Ascencia Business School Malta](https://www.ascencia-business-school.mt/) site with a fresh UI theme.
 
+# Deployed Link
+https://angel-portal-lac.vercel.app/
+
 ## Pages
 
 - **Home** – Hero section, programme grid, about preview, Why Floriana highlights, director's message, campus cards, partners, news, and CTA banner.
